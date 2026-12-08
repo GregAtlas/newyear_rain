@@ -54,16 +54,16 @@ pip install pygame-ce
 
 Run in your preferred mode:
 ```bash
-python matrix_screensaver.py            # Run screensaver (full multi-monitor overlay)
-python matrix_screensaver.py --config   # Open GUI settings & font diagnostics
-python matrix_screensaver.py -w         # Run as Windows Live Wallpaper (with tray icon)
+python ala_matrix_screensaver.py            # Run screensaver (full multi-monitor overlay)
+python ala_matrix_screensaver.py --config   # Open GUI settings & font diagnostics
+python ala_matrix_screensaver.py -w         # Run as Windows Live Wallpaper (with tray icon)
 ```
 
 ### 2. Build Standalone Windows `.exe` / `.scr`
 
 ```cmd
 pip install pygame-ce pyinstaller
-pyinstaller --onefile --windowed --name "NewYear_Rain" matrix_screensaver.py
+pyinstaller --onefile --windowed --name "NewYear_Rain" ala_matrix_screensaver.py
 ```
 
 - **Install as Windows Screensaver (`.scr`):**
