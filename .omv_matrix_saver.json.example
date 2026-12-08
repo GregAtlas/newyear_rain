@@ -1,0 +1,22 @@
+{
+    "enabled_scripts": [
+        "armenian",
+        "georgian",
+        "arabic",
+        "chinese"
+    ],
+    "palette": [
+        "#5dacdf",
+        "#a8e0ff",
+        "#c8a030"
+    ],
+    "head_color": "#a8e0ff",
+    "background_color": "#050a14",
+    "accent_probability": 0.25,
+    "font_size": 16,
+    "interval_ms": 130,
+    "fade_factor": 0.03,
+    "brightness": 1.0,
+    "column_density": 0.85,
+    "wallpaper_mode": false
+}
