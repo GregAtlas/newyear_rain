@@ -78,6 +78,8 @@ pyinstaller --onefile --windowed --name "NewYear_Rain" matrix_screensaver.py
 
 ## ⚙️ Configuration
 
+![Settings GUI](screenshots/settings.png)
+
 Settings are stored in `~/.omv_matrix_saver.json` (see `.omv_matrix_saver.json.example` for reference).
 You can edit everything visually through the `--config` GUI, including built-in **Font Diagnostics**
 to verify which system fonts are active for each Unicode script.
