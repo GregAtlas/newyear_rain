@@ -2,7 +2,7 @@
 
 # NewYear_Rain 🎄❄️
 
-A festive Unicode digital rain screensaver & native Windows live wallpaper for Windows and Linux.
+A festive Unicode digital rain screensaver & native Windows live wallpaper for Windows.
 
 Inspired by the **GreenRainComponent** from [OpenMediaVault](https://www.openmediavault.org/),
 rewritten in Python/Pygame with multi-script Unicode support, a GUI settings editor,
