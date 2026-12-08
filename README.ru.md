@@ -47,5 +47,51 @@
 
 Требуется **Python 3.10+** и `pygame-ce` (рекомендуется для Python 3.13+) или `pygame`:
 
+Запуск в нужном режиме:
+```bash
+python ala_matrix_screensaver.py            # Run screensaver (full multi-monitor overlay)
+python ala_matrix_screensaver.py --config   # Open GUI settings & font diagnostics
+python ala_matrix_screensaver.py -w         # Run as Windows Live Wallpaper (with tray icon)
+```
+
+### 2. Сборка автономного .exe / .scr для Windows
+
+```cmd
+pip install pygame-ce pyinstaller
+pyinstaller --onefile --windowed --name "NewYear_Rain" ala_matrix_screensaver.py
+```
+
+- ** Сборка автономного .exe (`.scr`):**
+  1. Скопируйте dist\NewYear_Rain.exe и переименуйте в NewYear_Rain.scr.
+  2. Правый клик по NewYear_Rain.scr → Установить (или скопируйте в C:\Windows\System32\).
+  3. Откройте control desk.cpl,,@screensaver для предпросмотра или нажмите Параметры... для открытия GUI.
+- **Запуск как живые обои:**
+  - Откройте control desk.cpl,,@screensaver для предпросмотра или нажмите Параметры... для открытия GUI.
+  - Управление или закрытие обоев через иконку в системном трее возле часов (или нажмите Esc / F11 / Ctrl+Q на рабочем столе).
+
+---
+
+## ⚙️ Конфигурация
+
+![Settings GUI](screenshots/settings.png)
+
+Настройки хранятся в ~/.omv_matrix_saver.json (см. .omv_matrix_saver.json.example для примера).
+Всё можно редактировать визуально через GUI --config, включая встроенную диагностику шрифтов
+для проверки, какие системные шрифты активны для каждого Unicode-скрипта.
+
+---
+
+## 📜  Лицензия и благодарности
+
+
+
+
+
+
+
+
+
+
+
 ```bash
 pip install pygame-ce
