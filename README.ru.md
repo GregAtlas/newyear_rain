@@ -1,6 +1,6 @@
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md)
 
-# NewYear_Rain 🎄❄️
+# Новый Год!Снегопад! 🎄❄️
 
 Праздничная заставка «цифровой дождь» из Unicode-символов и нативные живые обои Windows для Windows и Linux.
 
