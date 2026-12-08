@@ -1,3 +1,5 @@
+ [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md)
+
 # NewYear_Rain 🎄❄️
 
 A festive Unicode digital rain screensaver & native Windows live wallpaper for Windows and Linux.
