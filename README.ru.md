@@ -83,15 +83,9 @@ pyinstaller --onefile --windowed --name "NewYear_Rain" ala_matrix_screensaver.py
 
 ## 📜  Лицензия и благодарности
 
-
-
-
-
-
-
-
-
-
-
+- **Copyright (C) 2026 Greg**
+- Based on the `GreenRainComponent` from [OpenMediaVault](https://www.openmediavault.org/) —
+  Original Copyright (C) 2009–2022 **Volker Theile** `<volker.theile@openmediavault.org>`.
+- Licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the [LICENSE](LICENSE) file for details.
 ```bash
 pip install pygame-ce
