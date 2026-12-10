@@ -1,11 +1,10 @@
  [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md)
+
+# NewYear_Rain 🎄❄️
  [![GitHub release](https://shields.io)](https://github.com)
  [![GitHub all releases](https://shields.io)](https://github.com)
  [![Platform](https://shields.io)](https://github.com)
  [![License: GPL v3](https://shields.io)](LICENSE)
-
-
-# NewYear_Rain 🎄❄️
 
 A festive Unicode digital rain screensaver & native Windows live wallpaper for Windows.
 
