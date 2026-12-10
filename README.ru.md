@@ -45,6 +45,9 @@
 
 ## 📦 Установка и использование
 
+### 0. 📥 Скачать готовую сборку для Windows (.exe / .scr)
+Скачайте **NewYear2027_Rain.exe** (живые обои) или **NewYear2027_Rain.scr** (заставка) со страницы **[последнего релиза (v1.0.0)](https://github.com)** — установка Python не требуется.
+
 ### 1. Запуск из исходников
 
 Требуется **Python 3.10+** и `pygame-ce` (рекомендуется для Python 3.13+) или `pygame`:
@@ -55,10 +58,8 @@ python ala_matrix_screensaver.py            # Run screensaver (full multi-monito
 python ala_matrix_screensaver.py --config   # Open GUI settings & font diagnostics
 python ala_matrix_screensaver.py -w         # Run as Windows Live Wallpaper (with tray icon)
 ```
-### 2. 📥 Скачать готовую сборку для Windows (.exe / .scr)
-Скачайте **NewYear2027_Rain.exe** (живые обои) или **NewYear2027_Rain.scr** (заставка) со страницы **[последнего релиза (v1.0.0)](https://github.com)** — установка Python не требуется.
 
-### 3. Сборка автономного .exe / .scr для Windows
+### 2. Сборка автономного .exe / .scr для Windows
 
 ```cmd
 pip install pygame-ce pyinstaller
