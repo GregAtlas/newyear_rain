@@ -1,6 +1,10 @@
 [🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md)
 
 # Новый Год! и Снегопад! 🎄❄️
+[![GitHub release](https://shields.io)](https://github.com)
+[![GitHub all releases](https://shields.io)](https://github.com)
+[![Platform](https://shields.io)](https://github.com)
+[![License: GPL v3](https://shields.io)](LICENSE)
 
 Праздничная заставка «цифровой дождь» а-ля Матрица из Unicode-символов и нативные живые обои Windows для Windows.
 
