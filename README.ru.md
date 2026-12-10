@@ -47,7 +47,7 @@
 
 ### 📥 1. Скачать готовую сборку для Windows (без установки Python)
 
-Скачайте **NewYear2027_Rain.exe** (живые обои и настройки) или **NewYear2027_Rain.scr** (экранная заставка Windows) со страницы **[релизов на GitHub](https://github.com)**:
+Скачайте **NewYear2027_Rain.exe** (живые обои) или **NewYear2027_Rain.scr** (экранная заставка Windows) со страницы **[релизов на GitHub](https://github.com)**:
 
 - **Живые обои:** запустите `NewYear2027_Rain.exe --wallpaper` (или `NewYear2027_Rain.exe --config` для открытия окна настроек).
 - **Заставка (скринсейвер):** нажмите правой кнопкой мыши по `NewYear2027_Rain.scr` → **Установить** (или скопируйте файл в `C:\Windows\System32\`).
