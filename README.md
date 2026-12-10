@@ -46,6 +46,9 @@ cozy New Year desktop companion.
 
 ## 📦 Installation & Usage
 
+### 0. 📥 Download Ready-to-Use Windows Build (.exe / .scr)
+Download **NewYear2027_Rain.exe** (Live Wallpaper) or **NewYear2027_Rain.scr** (Screensaver) directly from the **[Latest Release (v1.0.0)](https://github.com)** — no Python installation required.
+
 ### 1. Run from Source
 
 Requires **Python 3.10+** and `pygame-ce` (recommended for Python 3.13+) or `pygame`:
@@ -60,10 +63,8 @@ python ala_matrix_screensaver.py            # Run screensaver (full multi-monito
 python ala_matrix_screensaver.py --config   # Open GUI settings & font diagnostics
 python ala_matrix_screensaver.py -w         # Run as Windows Live Wallpaper (with tray icon)
 ```
-### 2. 📥 Download Ready-to-Use Windows Build (.exe / .scr)
-Download **NewYear2027_Rain.exe** (Live Wallpaper) or **NewYear2027_Rain.scr** (Screensaver) directly from the **[Latest Release (v1.0.0)](https://github.com)** — no Python installation required.
 
-### 3. Build Standalone Windows `.exe` / `.scr`
+### 2. Build Standalone Windows `.exe` / `.scr`
 
 ```cmd
 pip install pygame-ce pyinstaller
